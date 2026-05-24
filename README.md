@@ -1,5 +1,7 @@
 ﻿# Closira AI Workflow
 
+(Note: The commit history says Antigravity AI Agent because the work was pushed via Google Antigravity's IDE)
+
 An AI-powered customer support CLI prototype for SMB clinics, built with Python 3.11 and the Anthropic Claude API. Demonstrates a deterministic multi-stage conversation workflow: FAQ answering to lead qualification to escalation handling to session summary.
 
 ---
