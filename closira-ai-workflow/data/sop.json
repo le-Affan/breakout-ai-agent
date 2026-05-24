@@ -1,0 +1,234 @@
+{
+  "clinic": {
+    "name": "Bloom Aesthetics Clinic",
+    "tagline": "Reveal Your Natural Beauty",
+    "contact": {
+      "phone": "+1-800-BLOOM-00",
+      "email": "hello@bloomaesthetics.com",
+      "website": "https://www.bloomaesthetics.com",
+      "address": "123 Petal Lane, Beverly Hills, CA 90210"
+    },
+    "hours": {
+      "monday_friday": "9:00 AM – 7:00 PM",
+      "saturday": "10:00 AM – 5:00 PM",
+      "sunday": "Closed"
+    }
+  },
+
+  "services": [
+    {
+      "id": "SVC001",
+      "name": "Botox / Neurotoxin Injections",
+      "category": "Injectables",
+      "description": "Temporarily relaxes muscles to smooth dynamic wrinkles on the forehead, glabella, and crow's feet.",
+      "duration_minutes": 30,
+      "price_range": "$10–$15 per unit",
+      "typical_units": "20–50 units per session",
+      "downtime": "None to minimal",
+      "faq": [
+        "Results last 3–4 months.",
+        "Mild bruising or swelling may occur.",
+        "Avoid lying down for 4 hours post-treatment."
+      ]
+    },
+    {
+      "id": "SVC002",
+      "name": "Dermal Fillers",
+      "category": "Injectables",
+      "description": "Hyaluronic acid-based fillers used to restore volume, contour cheeks, lips, and jawline.",
+      "duration_minutes": 45,
+      "price_range": "$600–$900 per syringe",
+      "typical_units": "1–3 syringes per area",
+      "downtime": "1–3 days (possible swelling/bruising)",
+      "faq": [
+        "Results last 9–18 months depending on product and area.",
+        "Reversible with hyaluronidase.",
+        "Avoid blood thinners 1 week prior."
+      ]
+    },
+    {
+      "id": "SVC003",
+      "name": "HydraFacial",
+      "category": "Skin Care",
+      "description": "Multi-step facial treatment combining cleansing, exfoliation, extraction, hydration, and antioxidant protection.",
+      "duration_minutes": 60,
+      "price_range": "$150–$300 per session",
+      "downtime": "None",
+      "faq": [
+        "Recommended monthly for best results.",
+        "Safe for all skin types.",
+        "Instant glow with no downtime."
+      ]
+    },
+    {
+      "id": "SVC004",
+      "name": "Laser Hair Removal",
+      "category": "Laser Treatments",
+      "description": "Permanent hair reduction using laser energy targeting melanin in hair follicles.",
+      "duration_minutes": "15–90 (area-dependent)",
+      "price_range": "$75–$400 per session",
+      "sessions_required": "6–8 sessions recommended",
+      "downtime": "None to minimal redness",
+      "faq": [
+        "Works best on dark hair / light skin contrast.",
+        "Avoid sun exposure 2 weeks before and after.",
+        "Shave the area 24 hours before appointment."
+      ]
+    },
+    {
+      "id": "SVC005",
+      "name": "Chemical Peel",
+      "category": "Skin Care",
+      "description": "Exfoliating treatment using chemical solutions (glycolic, salicylic, TCA) to improve skin texture, tone, and clarity.",
+      "duration_minutes": 30,
+      "price_range": "$100–$400 per session",
+      "downtime": "1–7 days depending on peel depth",
+      "faq": [
+        "Superficial peels require no downtime.",
+        "Medium/deep peels may require 5–7 days of peeling.",
+        "Use SPF 30+ and avoid direct sun for 2 weeks post-peel."
+      ]
+    },
+    {
+      "id": "SVC006",
+      "name": "Microneedling",
+      "category": "Skin Rejuvenation",
+      "description": "Collagen induction therapy using fine needles to stimulate skin remodeling and treat acne scars, fine lines, and texture.",
+      "duration_minutes": 60,
+      "price_range": "$300–$600 per session",
+      "sessions_required": "3–6 sessions recommended",
+      "downtime": "24–72 hours redness",
+      "faq": [
+        "Can be combined with PRP (Platelet-Rich Plasma) for enhanced results.",
+        "Avoid actives (retinol, AHAs) for 5 days post-treatment.",
+        "Sunscreen is mandatory post-procedure."
+      ]
+    },
+    {
+      "id": "SVC007",
+      "name": "Body Contouring (CoolSculpting)",
+      "category": "Body Treatments",
+      "description": "Non-invasive fat reduction using controlled cooling (cryolipolysis) to eliminate stubborn fat cells.",
+      "duration_minutes": 60,
+      "price_range": "$750–$1,500 per applicator",
+      "downtime": "None",
+      "faq": [
+        "Results visible in 1–3 months.",
+        "Best for patients within 30 lbs of ideal weight.",
+        "Not a weight-loss solution – targets specific fat pockets."
+      ]
+    }
+  ],
+
+  "consultation_process": {
+    "steps": [
+      {
+        "step": 1,
+        "name": "Initial Inquiry",
+        "description": "Patient contacts clinic via phone, web chat, or form. AI agent collects name, concern, and preferred service.",
+        "handled_by": "AI Agent (FAQ + Qualification Stage)"
+      },
+      {
+        "step": 2,
+        "name": "Needs Qualification",
+        "description": "Agent assesses treatment eligibility criteria: skin type, medical history flags, prior treatments, budget range.",
+        "handled_by": "AI Agent (Qualification Stage)"
+      },
+      {
+        "step": 3,
+        "name": "Appointment Booking",
+        "description": "Qualified patient is offered available slots. Booking confirmation sent via email/SMS.",
+        "handled_by": "Human Staff / Booking System"
+      },
+      {
+        "step": 4,
+        "name": "Pre-Treatment Prep",
+        "description": "Patient receives service-specific prep instructions (e.g., avoid blood thinners, shave area, no retinol).",
+        "handled_by": "Automated Email + AI Agent"
+      },
+      {
+        "step": 5,
+        "name": "Consultation / Treatment",
+        "description": "In-clinic consultation with licensed provider. Treatment performed.",
+        "handled_by": "Licensed Aesthetician / Nurse / MD"
+      },
+      {
+        "step": 6,
+        "name": "Post-Treatment Follow-up",
+        "description": "AI agent or staff follows up at 48h and 2-week marks. Collects feedback and flags concerns.",
+        "handled_by": "AI Agent + Human Staff"
+      }
+    ]
+  },
+
+  "escalation_triggers": [
+    {
+      "trigger": "Medical emergency or adverse reaction",
+      "action": "Immediately direct to emergency services (911) and escalate to clinic MD.",
+      "priority": "CRITICAL"
+    },
+    {
+      "trigger": "Patient expresses dissatisfaction or complaint",
+      "action": "Apologize, log complaint, escalate to clinic manager within 1 business hour.",
+      "priority": "HIGH"
+    },
+    {
+      "trigger": "Complex medical history (e.g., autoimmune, pregnancy, blood disorders)",
+      "action": "Flag for licensed provider review before any booking is confirmed.",
+      "priority": "HIGH"
+    },
+    {
+      "trigger": "Pricing negotiation or discount request",
+      "action": "Escalate to front desk staff or sales coordinator.",
+      "priority": "MEDIUM"
+    },
+    {
+      "trigger": "Request not covered in SOP",
+      "action": "Acknowledge inquiry, escalate to appropriate team member.",
+      "priority": "MEDIUM"
+    }
+  ],
+
+  "faq": [
+    {
+      "question": "Is a consultation required before treatment?",
+      "answer": "Yes, all new patients require an initial consultation (in-person or virtual) before any injectable or laser treatment."
+    },
+    {
+      "question": "Do you accept insurance?",
+      "answer": "We do not accept insurance as our services are elective/cosmetic. We accept all major credit cards, FSA/HSA cards, and offer financing through CareCredit."
+    },
+    {
+      "question": "What is your cancellation policy?",
+      "answer": "We require 24-hour notice for cancellations. Late cancellations or no-shows may incur a $50 fee."
+    },
+    {
+      "question": "Are your providers licensed?",
+      "answer": "Yes. All treatments are performed by licensed medical aestheticians, registered nurses, or board-certified physicians."
+    },
+    {
+      "question": "Can I combine treatments?",
+      "answer": "In many cases, yes. Our providers will recommend safe combination protocols during your consultation."
+    },
+    {
+      "question": "Do you offer gift cards?",
+      "answer": "Yes! Gift cards are available in any denomination online or at the front desk."
+    }
+  ],
+
+  "lead_qualification_criteria": {
+    "required_fields": ["name", "email", "phone", "primary_concern", "service_of_interest"],
+    "disqualifying_flags": [
+      "Active pregnancy",
+      "Keloid scar history (for laser/microneedling)",
+      "Active skin infection at treatment site",
+      "Recent isotretinoin use (within 6 months) for certain peels"
+    ],
+    "warm_lead_indicators": [
+      "Specific service requested",
+      "Ready to book within 30 days",
+      "Has asked about pricing",
+      "Returning patient"
+    ]
+  }
+}
